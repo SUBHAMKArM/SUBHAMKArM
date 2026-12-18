@@ -93,10 +93,14 @@ engineer:
 
 #### 🌐 Web, Frameworks & DevOps
 <p align="left">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
@@ -108,13 +112,16 @@ engineer:
 
 ## 🚀 Featured Master Architecture Projects
 
-| Project | Domain | Key Technologies | Architecture Highlight |
+| Project | Domain | Key Technologies | Architecture Highlight & Links |
 | :--- | :---: | :--- | :--- |
-| 📊 **AI Excel Architect** | Local AI · Automation | `Python` `llama.cpp` `Ollama` `xlsxwriter` | Multi-agent prompt synthesis engine. Locally-supervised GGUF LLM via SSE streaming generates formatted multi-tab `.xlsx` workbooks and `.docx` reports from natural language. |
-| 📐 **SUDOMAX Patent Engine** | Systems · Pipelines | `Python` `Headless Edge` `SVG` `PDF` | Automated headless Edge rendering pipeline converting layered system diagrams into vector-perfect USPTO/A4-compliant patent figures — zero human intervention. |
-| 💳 **Onepay Transit Hub** | IoT · FinTech · Edge | `ESP32` `NFC PN532` `Python` `Offline-First` | Tap-to-pay NFC transit infrastructure for unbanked users. Sub-millisecond contactless ledger verification for zero-connectivity public transport environments. |
-| 🎙️ **Victus AI Assistant** | Local AI · OS Control | `Python` `Vosk` `PyQt5` `Flask` `Ollama` | Full-duplex multilingual JARVIS (EN/HI/BN). Offline hotword → autonomous LLM routing → hardware-level PC controls via transparent floating HUD. |
-| 🛰️ **Codex AeroIntel** | Edge AI · Android | `FastAPI` `Ollama` `edge-tts` `ONNX` `Capacitor` | 100% offline edge AI weather cockpit. On-device LLM summarization + neural TTS, with 30-min cache throttle, packaged as native Android APK. |
+| 🍽️ **KolkataQR Menu** | Full-Stack SaaS · Local Web | `Next.js 16` `TypeScript` `Tailwind` `Firestore` `Vercel` | Zero-cost digital QR menu, guided mini-chatbot & WhatsApp table-booking/cart platform for Kolkata cafes, with printable table QR sheets and rate-limited tracking.<br/>🔗 [Live Demo](https://kolkata-qr-menu.vercel.app/) · [Sample Cafe Menu](https://kolkata-qr-menu.vercel.app/brew-house-saltlake) · [QR Generator](https://kolkata-qr-menu.vercel.app/brew-house-saltlake/qr) · [GitHub](https://github.com/SUBHAMKArM/kolkata-qr-menu) |
+| 🎙️ **Victus AI Assistant** | Local AI · OS Control | `Python` `Vosk` `PyQt5` `Flask` `Ollama` | Full-duplex multilingual JARVIS (EN/HI/BN). Offline hotword → autonomous LLM routing → hardware-level PC controls via transparent floating HUD.<br/>🔗 [GitHub](https://github.com/SUBHAMKArM/Victus-ai) |
+| 🛰️ **Codex AeroIntel** | Edge AI · Android | `FastAPI` `Ollama` `edge-tts` `ONNX` `Capacitor` | 100% offline edge AI weather cockpit. On-device LLM summarization + neural TTS, with 30-min cache throttle, packaged as native Android APK.<br/>🔗 [GitHub](https://github.com/SUBHAMKArM/AeroIntel-App) |
+| 📊 **AI Excel Architect** | Local AI · Automation | `Python` `llama.cpp` `Ollama` `xlsxwriter` | Multi-agent prompt synthesis engine. Locally-supervised GGUF LLM via SSE streaming generates formatted multi-tab `.xlsx` workbooks and `.docx` reports from natural language.<br/>🔒 *Local / Private Build* |
+| 📐 **SUDOMAX Patent Engine** | Systems · Pipelines | `Python` `Headless Edge` `SVG` `PDF` | Automated headless Edge rendering pipeline converting layered system diagrams into vector-perfect USPTO/A4-compliant patent figures — zero human intervention.<br/>🔒 *Patent Archive / Private* |
+| 💳 **Onepay Transit Hub** | IoT · FinTech · Edge | `ESP32` `NFC PN532` `Python` `Offline-First` | Tap-to-pay NFC transit infrastructure for unbanked users. Sub-millisecond contactless ledger verification for zero-connectivity public transport environments.<br/>🔒 *Private Architecture* |
+| ☕ **Aroma Brew Cafe** | Full-Stack Web Portal | `HTML5` `CSS3` `Vanilla JS` | Multi-tier responsive cafe portal supporting customer menu browsing, table booking, and staff/manager workflows.<br/>🔒 *Local / Private Portal* |
+| 🏛️ **Civic ROI Engine** | Search · Local Cache | `Python` `Streamlit` `SQLite` `Ollama` | Civic grievance search & analysis workbench backed by a composite-indexed SQLite caching vault.<br/>🔒 *Local Prototype* |
 
 ---
 
